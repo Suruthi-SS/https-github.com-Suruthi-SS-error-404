@@ -1,0 +1,6 @@
+node_modules/
+admin.json
+members.json
+admin-setup.js
+.env
+.DS_Store

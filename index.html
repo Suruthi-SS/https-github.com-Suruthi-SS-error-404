@@ -1,0 +1,67 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#141916" />
+  <title>Error 404 — LeetCode Team Tracker</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="shell">
+
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="Error 404 team home">
+        <span class="brand-icon">404</span>
+        <span>ERROR <b>404</b><small>LEETCODE TEAM</small></span>
+      </a>
+      <div class="live"><i></i> PUBLIC PROFILE DATA</div>
+    </header>
+
+    <section class="intro">
+      <div class="eyebrow">TEAM DASHBOARD <span>·</span> EST. TOGETHER</div>
+      <h1>One team.<br /><em>Every problem.</em></h1>
+      <p>A live look at what we've solved. Pulled directly from our public LeetCode profiles.</p>
+    </section>
+
+    <section class="summary" aria-label="Team totals">
+      <div class="summary-label">
+        TEAM PROGRESS
+        <span id="today-date">—</span>
+      </div>
+      <div class="summary-grid">
+        <div>
+          <strong id="team-total">—</strong>
+          <span>PROBLEMS SOLVED</span>
+        </div>
+        <div>
+          <strong id="team-today">—</strong>
+          <span>SOLVED TODAY</span>
+        </div>
+        <div class="team-dots" id="team-dots" aria-label="Team members"></div>
+      </div>
+    </section>
+
+    <section class="section-heading">
+      <div>
+        <div class="eyebrow">THE CREW</div>
+        <h2>Our leaderboard</h2>
+      </div>
+      <div class="actions">
+        <button id="copy-report" class="refresh">Copy Daily Report</button>
+        <button id="refresh" class="refresh"><span>↻</span> Refresh</button>
+      </div>
+    </section>
+
+    <section id="members" class="members" aria-live="polite"></section>
+
+    <footer>
+      <span>ERROR 404 <b>·</b> BUILT TO KEEP EACH OTHER MOVING</span>
+      <span id="updated">Connecting to LeetCode…</span>
+    </footer>
+
+  </main>
+  <script src="/app.js" defer></script>
+</body>
+</html>

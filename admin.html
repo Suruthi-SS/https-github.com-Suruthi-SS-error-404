@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#141916">
+  <title>Admin | Error 404</title>
+  <link rel="stylesheet" href="/admin.css">
+</head>
+<body>
+  <main class="container">
+    <header class="topbar">
+      <a href="/" class="brand">
+        <span class="brand-icon">404</span>
+        <span>ERROR <b>404</b><small>ADMIN PANEL</small></span>
+      </a>
+      <a href="/" class="back-link">← Dashboard</a>
+    </header>
+
+    <section class="page-heading">
+      <p class="eyebrow">TEAM MANAGEMENT</p>
+      <h1>Admin <span>Control</span></h1>
+      <p>Manage your LeetCode team members.</p>
+    </section>
+
+    <section id="login-section" class="panel">
+      <h2>Admin Login</h2>
+      <p>Enter your admin password to continue.</p>
+
+      <form id="login-form">
+        <label for="password">Admin Password</label>
+        <input
+          type="password"
+          id="password"
+          placeholder="Enter your password"
+          required
+          autocomplete="current-password"
+        >
+        <button type="submit" id="login-button">Login</button>
+        <p id="login-message" class="message" role="alert"></p>
+      </form>
+    </section>
+
+    <section id="admin-section" class="hidden">
+      <div class="panel welcome-panel">
+        <div>
+          <p class="eyebrow">ADMINISTRATOR</p>
+          <h2>Manage your team</h2>
+        </div>
+        <button id="logout-button" class="secondary-button">Logout</button>
+      </div>
+
+      <div class="panel">
+        <h2>Add Team Member</h2>
+        <p>Add a member using their public LeetCode username.</p>
+
+        <form id="add-member-form">
+          <label for="member-name">Member Name</label>
+          <input
+            type="text"
+            id="member-name"
+            placeholder="Enter member name"
+            maxlength="60"
+            required
+          >
+
+          <label for="member-username">LeetCode Username</label>
+          <input
+            type="text"
+            id="member-username"
+            placeholder="Enter LeetCode username"
+            maxlength="50"
+            required
+          >
+
+          <button type="submit" id="add-button">Add Member</button>
+          <p id="add-message" class="message" role="alert"></p>
+        </form>
+      </div>
+
+      <div class="panel">
+        <h2>Team Members</h2>
+        <p>Remove a member from the public dashboard.</p>
+        <div id="member-list"></div>
+        <p id="members-message" class="message" role="alert"></p>
+      </div>
+    </section>
+
+    <footer>
+      ERROR 404 · TEAM ADMINISTRATION
+    </footer>
+  </main>
+
+  <script src="/admin.js" defer></script>
+</body>
+</html>
